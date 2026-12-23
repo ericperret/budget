@@ -14,6 +14,8 @@ Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule p
 - **Dépenses et recettes par poste :** un clic sur une année, puis sur un poste, ouvre le détail.
 - **Infobulles :** explication, montant exact, document source, numéro de tableau ou page.
 - **À qui l'État verse :** institutions, opérateurs et collectivités, nom par nom, en 2025.
+- **Plus de 1 Md€ :** liste des plus gros postes, avec recherche, et onglet Fourre-tout pour ce qui n'est pas détaillé.
+- **Budget exécuté 2025 :** les 125 programmes du budget général et leurs catégories.
 
 ## Les retraites par décile
 
@@ -25,7 +27,8 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 
 ## Méthode
 
-- **Pas de double compte :** les cotisations imputées, la production pour emploi final propre et les crédits d'impôt sont retirés, comme dans les lignes « hors éléments imputés » de l'Insee.
+- **Pas de double compte :** les cotisations imputées et la production pour emploi final propre sont retirées des dépenses et des recettes.
+- **Crédits d'impôt en brut :** l'impôt entier est en recette, le crédit d'impôt restituable en dépense, comme dans les tableaux de l'Insee.
 - **Intitulés :** repris des tableaux officiels. La mention « calcul » signale une ligne obtenue par différence.
 - **Estimations :** par fonction, les écritures retirées sont réparties au prorata. L'impôt sur les pensions est calculé au barème des revenus 2020 (une part, plus de 65 ans, aucun autre revenu).
 - **Écarts :** quand deux sources officielles ne donnent pas le même montant, la différence est affichée.
@@ -36,6 +39,8 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 - Insee, comptes nationaux annuels, base 2020
 - DREES, comptes de la protection sociale, comptes de la santé, échantillon interrégimes de retraités 2020
 - Compte général de l'État 2025, rapports annuels de performances 2025
+- Projet de loi relatif aux résultats de la gestion 2025, annexes 1 et 2
+- Commission des comptes de la Sécurité sociale, rapport d'octobre 2026
 - Annexe « Opérateurs de l'État » au projet de loi de finances 2027
 
 ## Utilisation
@@ -46,4 +51,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 5.1, 23/12/2026
+Eric PERRET, version 7.1, 23/12/2026
