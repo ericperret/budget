@@ -2,7 +2,7 @@
 
 Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule page HTML. Aucun serveur, aucune librairie, aucun lien externe.
 
-**Voir la page : https://ericperret.github.io/budget/finances_publiques.html**
+## [Voir la page en direct](https://ericperret.github.io/budget/finances_publiques.html)
 
 ![Vue générale : recettes, dépenses, structure de la dépense et postes de 2025](copie_generale.png)
 
