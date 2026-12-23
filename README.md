@@ -42,6 +42,7 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 - Compte général de l'État 2025, rapports annuels de performances 2025
 - Projet de loi relatif aux résultats de la gestion 2025, annexes 1 et 2
 - Commission des comptes de la Sécurité sociale, rapport d'octobre 2026
+- Agirc-Arrco, chiffres clés 2024 et 2025 ; Unédic, rapport financier 2025
 - Annexe « Opérateurs de l'État » au projet de loi de finances 2027
 
 ## Utilisation
@@ -52,4 +53,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 7.2, 23/12/2026
+Eric PERRET, version 7.3, 23/12/2026
