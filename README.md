@@ -16,7 +16,9 @@ Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule p
 - **À qui l'État verse :** institutions, opérateurs et collectivités, nom par nom, en 2025.
 - **Plus de 1 Md€ :** liste des plus gros postes, avec recherche, et onglet Fourre-tout pour ce qui n'est pas détaillé.
 - **Budget exécuté 2025 :** les 125 programmes du budget général et leurs catégories.
-- **À étudier :** points mis de côté, avec montant, source et piste.
+- **Sécurité sociale :** produits, charges et résultat des cinq branches, en 2024 et 2025.
+- **Dossiers :** associations subventionnées, 459 dépenses fiscales, engagements futurs de l'État, hôpitaux, marchés sans mise en concurrence, exonérations.
+- **Todo list :** points ouverts, rangés par priorité.
 
 ## Les retraites par décile
 
@@ -53,4 +55,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 7.3, 23/12/2026
+Eric PERRET, version 9.3, 23/12/2026
