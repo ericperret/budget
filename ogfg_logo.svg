@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  +-----------------------------------------------------------------+
+  +=================================================================+
   | Nom     : ogfg_logo.svg                                         |
   | Objet   : logo, Observatoire guyanais de la fonte des glaciers  |
   | Auteur  : Eric PERRET                                           |
   | Date    : 24/12/2026                                            |
-  | Version : 1.0                                                   |
+  | Version : 1.1                                                   |
   | Nature  : cas d'école, association fictive                      |
-  +-----------------------------------------------------------------+
+  +=================================================================+
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="Une grenouille jaune et noire, pétrifiée sur une route, prise dans les phares d'un glacier qui avance">
 <defs>
