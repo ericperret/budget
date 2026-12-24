@@ -1,6 +1,6 @@
 # Finances publiques de la France, 1970-2025
 
-Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule page HTML. Aucun serveur, aucune librairie, aucun lien externe.
+Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule page HTML. Aucun serveur, aucune librairie. Seuls liens externes : les PDF des comptes au Journal officiel.
 
 ## [Voir la page en direct](https://ericperret.github.io/budget/finances_publiques.html)
 
@@ -45,7 +45,7 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 
 - Un poste garde la même couleur quels que soient l'année, le périmètre et la vue.
 - Aux niveaux suivants, il garde la couleur de son parent, du ton le plus fort au plus clair.
-- Montant négatif : zébré, couleur du parent et blanc.
+- Montant négatif, ou association sans comptes trouvés (Guyane) : zébré, couleur du parent et blanc.
 - Dans la carte, une mission prend la couleur de la fonction la plus proche. C'est un repère, sans effet sur les montants.
 
 ## Sources
@@ -59,7 +59,8 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 - Annexes « Opérateurs de l'État » et associations subventionnées au projet de loi de finances 2027
 - IGF-IGAS, rapport sur les hôpitaux publics, 2025
 - Adresses des associations de Guyane : Répertoire national des associations (RNA), ministère de l'Intérieur, données ouvertes publiées sur data.gouv.fr (https://www.data.gouv.fr/datasets/repertoire-national-des-associations), fichier `rna_waldec_20261001_dpt_973.csv` du 1er octobre 2026. Aucune autre source n'est utilisée pour les adresses.
-- Comptes annuels des associations de Guyane : Journal officiel des associations, données ouvertes de la DILA (jeu `jo_associations`), recherche par numéro SIREN le 24/12/2026 pour les 46 associations qui ont reçu plus de 153 000 € de l'État en 2025.
+- Comptes annuels des associations de Guyane : Journal officiel des associations, données ouvertes de la DILA (jeu `jo_associations`), recherche par numéro SIREN le 24/12/2026 pour les 46 associations qui ont reçu plus de 153 000 € de l'État en 2025. Les PDF déposés s'ouvrent depuis la page, sur journal-officiel.gouv.fr. Associations sans comptes trouvés : zébrées.
+- Argent de l'étranger : dernier dépôt de 18 associations de Guyane (exercices clos en 2023 et après), lu automatiquement le 24/12/2026. État publié : 1 (Croix-Rouge française, 24 997 596 € en 2025, note 26, page 38, toute l'association). Aucun état trouvé : 9. Annexe absente ou illisible automatiquement : 8, à lire à l'œil.
 
 ## Todo list
 
@@ -106,4 +107,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 10.7, 24/12/2026
+Eric PERRET, version 10.8, 24/12/2026
