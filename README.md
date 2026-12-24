@@ -16,7 +16,7 @@ Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule p
 - **Détail jusqu'au bénéficiaire :** hôpitaux compte par compte, hébergement et culture jusqu'au nom des associations, universités et écoles, recherche appliquée.
 - **Le même argent, vu autrement :** carte en rectangles en bas de page. Douze vues : programmes, opérateurs et collectivités, associations, niches fiscales, exonérations, Sécurité sociale, hôpitaux, autres transferts, marchés sans concurrence, engagements futurs, postes de plus de 1 Md€, tableau par année.
 - **Carte ou liste :** un bouton bascule la vue en liste complète, triable par nom ou par montant. Ctrl+clic sur un rectangle ouvre sa liste. Le rectangle « N autres » ouvre celle des postes trop petits pour être dessinés.
-- **Associations de Guyane :** un rectangle par association, ses versements dedans en pointillés. Classement par association, programme, commune, adresse ou versement, filtre sur le nom ou la rue.
+- **Associations de Guyane :** un rectangle par association, ses versements dedans en pointillés. Classement par association, programme, commune, adresse, comptes publiés ou versement, filtre sur le nom ou la rue.
 - **Recherche :** un seul champ pour toutes les vues, avec le nombre de résultats sur chaque bouton.
 - **Couleurs fixes :** un poste garde la même couleur quels que soient l'année, le périmètre et la vue ; la carte reprend les couleurs des fonctions. Montants négatifs en zébré.
 - **Méthode et sources :** bouton en pied de page.
@@ -59,6 +59,7 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 - Annexes « Opérateurs de l'État » et associations subventionnées au projet de loi de finances 2027
 - IGF-IGAS, rapport sur les hôpitaux publics, 2025
 - Adresses des associations de Guyane : Répertoire national des associations (RNA), ministère de l'Intérieur, données ouvertes publiées sur data.gouv.fr (https://www.data.gouv.fr/datasets/repertoire-national-des-associations), fichier `rna_waldec_20261001_dpt_973.csv` du 1er octobre 2026. Aucune autre source n'est utilisée pour les adresses.
+- Comptes annuels des associations de Guyane : Journal officiel des associations, données ouvertes de la DILA (jeu `jo_associations`), recherche par numéro SIREN le 24/12/2026 pour les 46 associations qui ont reçu plus de 153 000 € de l'État en 2025.
 
 ## Todo list
 
@@ -66,7 +67,7 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 
 - [x] **Associations, vue Guyane :** un rectangle par association, ses versements en sous-carrés pointillés ; classement par programme, par commune ou par association ; filtre sur le nom. *Fait, version 10.3.*
 - [x] **Associations, adresses :** adresse du siège et classement par adresse. *Fait, version 10.4 : 391 adresses sur 489.*
-- [ ] **Associations, comptes :** signaler celles dont les comptes sont publiés au Journal officiel. *À faire.*
+- [x] **Associations, comptes :** signaler celles dont les comptes sont publiés au Journal officiel. *Fait, version 10.7 : 21 associations avec comptes, 25 sans, sur 46.*
 
 ### Chiffres
 
@@ -105,4 +106,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 10.6, 24/12/2026
+Eric PERRET, version 10.7, 24/12/2026
