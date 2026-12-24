@@ -100,6 +100,10 @@ Montants 2025, toutes administrations sauf mention contraire.
 - [ ] **Service public de l’énergie** (9,5 ou 7,2 Md€) : Deux documents de l’État, deux montants pour 2025. *Pas commencé.*
 - [ ] **Aide médicale de l’État, vue État** (1,4 Md€) : Dans quelle ligne de l’Insee est le reste ? *Pas commencé.*
 
+## Cas d'école
+
+Pour apprendre à lire un dossier de subvention : [Observatoire guyanais de la fonte des glaciers](https://ericperret.github.io/budget/ogfg_site.html), **association fictive**. Douze mécanismes, la question à poser et la pièce à demander pour chacun. Aucun chiffre de l'étude n'en provient.
+
 ## Utilisation
 
 Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi hors ligne.
@@ -108,4 +112,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 10.11, 24/12/2026
+Eric PERRET, version 10.12, 24/12/2026
