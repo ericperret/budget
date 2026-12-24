@@ -13,12 +13,10 @@ Recettes, dépenses, PIB, déficit et dette, année par année, dans une seule p
 - **Structure de la dépense :** dépenses courantes, intérêts de la dette, investissement.
 - **Dépenses et recettes par poste :** un clic sur une année, puis sur un poste, ouvre le détail.
 - **Infobulles :** explication, montant exact, document source, numéro de tableau ou page.
-- **À qui l'État verse :** institutions, opérateurs et collectivités, nom par nom, en 2025.
-- **Plus de 1 Md€ :** liste des plus gros postes, avec recherche, et onglet Fourre-tout pour ce qui n'est pas détaillé.
-- **Budget exécuté 2025 :** les 125 programmes du budget général et leurs catégories.
-- **Sécurité sociale :** produits, charges et résultat des cinq branches, en 2024 et 2025.
-- **Dossiers :** associations subventionnées, 459 dépenses fiscales, engagements futurs de l'État, hôpitaux, marchés sans mise en concurrence, exonérations, enseignement supérieur, logement, culture et recherche appliquée.
-- **Todo list :** points ouverts, rangés par priorité.
+- **Détail jusqu'au bénéficiaire :** hôpitaux compte par compte, hébergement et culture jusqu'au nom des associations, universités et écoles, recherche appliquée.
+- **Le même argent, vu autrement :** carte en rectangles en bas de page. Douze vues : programmes, opérateurs et collectivités, associations, niches fiscales, exonérations, Sécurité sociale, hôpitaux, autres transferts, marchés sans concurrence, engagements futurs, postes de plus de 1 Md€, tableau par année.
+- **Recherche :** un seul champ pour toutes les vues, avec le nombre de résultats sur chaque bouton.
+- **Méthode et sources :** bouton en pied de page.
 
 ## Les retraites par décile
 
@@ -34,6 +32,7 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 - **Crédits d'impôt en brut :** l'impôt entier est en recette, le crédit d'impôt restituable en dépense, comme dans les tableaux de l'Insee.
 - **Intitulés :** repris des tableaux officiels. La mention « calcul » signale une ligne obtenue par différence.
 - **Estimations :** par fonction, les écritures retirées sont réparties au prorata. L'impôt sur les pensions est calculé au barème des revenus 2020 (une part, plus de 65 ans, aucun autre revenu).
+- **Montants précédés de « ≈ » :** montant de l'Insee réparti selon un autre document officiel, nommé dans l'infobulle.
 - **Écarts :** quand deux sources officielles ne donnent pas le même montant, la différence est affichée.
 - **Années récentes :** 2024 est semi-définitif, 2025 provisoire.
 
@@ -45,7 +44,37 @@ Les boutons Linéaire, Convexe et Optimum simulent une autre répartition, à en
 - Projet de loi relatif aux résultats de la gestion 2025, annexes 1 et 2
 - Commission des comptes de la Sécurité sociale, rapport d'octobre 2026
 - Agirc-Arrco, chiffres clés 2024 et 2025 ; Unédic, rapport financier 2025
-- Annexe « Opérateurs de l'État » au projet de loi de finances 2027
+- Annexes « Opérateurs de l'État » et associations subventionnées au projet de loi de finances 2027
+- IGF-IGAS, rapport sur les hôpitaux publics, 2025
+
+## Todo list
+
+Montants 2025, toutes administrations sauf mention contraire.
+
+### Priorité 1 : argent sans destinataire clair
+
+- [ ] **Autres transferts courants de l’État, économie et emploi (04.1)** (13,9 Md€) : Au moins 12,3 Md€ vont à d’autres administrations. Les exonérations remboursées à la Sécurité sociale (vue Exonérations) font 8,1 Md€ au plus : elles n’expliquent pas tout. Reste à trouver la suite, dont France compétences et France Travail. *3 recherches sur 5.*
+- [ ] **Autres transferts courants de l’État, 10 autres lignes** (7,9 Md€) : Sur 31,7 Md€, au moins 20,1 vont à d’autres administrations (vue Autres transferts) et 3,7 à l’hébergement (vue Autres transferts). Culture et recherche appliquée : en partie identifiées (vue Autres transferts). Restent surtout les services annexes à l’enseignement (1,3) et le sport (1,1). *4 recherches sur 5.*
+- [ ] **Transferts divers reçus (D75)** (17,6 Md€) : De qui vient cet argent, et à quel titre ? *Pas commencé.*
+- [ ] **Associations : versements sans objet indiqué** (5,4 Md€) : Liste 2025 intégrée (vue Associations). Reste à retrouver l’objet dans les conventions des ministères. *Commencé.*
+- [ ] **Associations : part non identifiée par la DREES** (14,5 Md€) : L’État a versé 11,8 Md€ aux associations en 2023, 10,5 en 2025. Quelle part vient des collectivités et de la Sécurité sociale ? *Commencé.*
+- [ ] **Transferts en capital de l’État, économie et emploi (04.1)** (11,7 Md€) : Le crédit d’impôt recherche (7,3) en fait peut-être partie. À vérifier auprès de l’Insee. *Hypothèse.*
+- [ ] **Transferts divers versés (D759)** (10,5 Md€) : Qui reçoit, et à quel titre ? *Pas commencé.*
+- [ ] **Avantages fiscaux sans bénéficiaires connus** (28,0 Md€) : 180 avantages sur 459 dont l’État ne donne pas le nombre de bénéficiaires, et 56 dont il ne chiffre pas le coût. *Vue Niches fiscales.*
+
+### Priorité 2 : détail qui manque pour choisir où agir
+
+- [ ] **Hôpitaux : primes régulières et services extérieurs** (4,8 Md€ de services extérieurs) : Comptes détaillés obtenus pour 2023 (vue Hôpitaux). Restent les primes à l’intérieur des salaires, et le contenu des comptes 61 et 62 : nettoyage, informatique, honoraires, assurances. *Rapport IGF-IGAS exploité.*
+- [ ] **Crédits d’impôt : part versée, part déduite** (20,2 Md€) : 33 crédits chiffrés, 19,5 Md€. Manque la part réellement remboursée au contribuable, au lieu d’être déduite. *Document lu en entier.*
+- [ ] **Marchés publics sans mise en concurrence** (42 279 marchés) : Croiser avec les seuils légaux : beaucoup sont réguliers (fournisseur unique, petit montant, urgence). Isoler ceux qui se répètent. *6 recherches sur 8.*
+- [ ] **Cotisations des employeurs par branche** (304,9 Md€) : Aucun document trouvé qui croise employeurs et branches. *En attente.*
+
+### Priorité 3 : chiffres à vérifier
+
+- [ ] **Cotisations Agirc-Arrco** (99,3 Md€) : Ce montant contient-il la compensation des allègements, payée par de l’argent public ? *Pas commencé.*
+- [ ] **Impôt sur le revenu : écart Insee et budget** (−15,9 Md€) : Les remboursements aux contribuables expliquent-ils toute la différence ? *Pas commencé.*
+- [ ] **Service public de l’énergie** (9,5 ou 7,2 Md€) : Deux documents de l’État, deux montants pour 2025. *Pas commencé.*
+- [ ] **Aide médicale de l’État, vue État** (1,4 Md€) : Dans quelle ligne de l’Insee est le reste ? *Pas commencé.*
 
 ## Utilisation
 
@@ -55,4 +84,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 9.6, 24/12/2026
+Eric PERRET, version 10.1, 24/12/2026
