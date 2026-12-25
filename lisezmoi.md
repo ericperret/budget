@@ -112,4 +112,4 @@ Ouvrir `finances_publiques.html` dans un navigateur. La page fonctionne aussi ho
 
 Utilisation libre et non commerciale, avec mention de la source et de l'auteur. Usage commercial interdit sans autorisation de l'auteur par mail.
 
-Eric PERRET, version 10.12, 24/12/2026
+Eric PERRET, version 10.13, 25/12/2026
